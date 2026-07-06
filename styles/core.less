@@ -1,0 +1,42 @@
+// highlight-selected
+
+atom-text-editor .highlights {
+  .highlight-selected .region {
+    border-width: 0px;
+  }
+  .highlight-selected.light-theme.background .region {
+    background-color: rgba(240, 130, 190, 0.2);
+  }
+}
+
+// Terminal
+
+.terminal.xterm {
+  margin: 6px;
+}
+
+// Autocomplete
+
+autocomplete-suggestion-list.select-list.popover-list {
+  ol.list-group {
+    li {
+      .character-match {
+        color: @accent-only-text-color !important;
+      }
+    }
+  }
+}
+
+// Misc
+
+.preview-pane .results-view .path-match-number {
+  // show number also on selected item
+  color: inherit;
+  opacity: 0.6;
+}
+
+.tool-panel.incompatible-packages {
+  // incompatible-packages isn't really a tool-panel and more a whole pane
+  .text(normal);
+  background-color: @level-2-color;
+}

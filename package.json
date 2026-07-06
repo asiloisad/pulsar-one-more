@@ -1,0 +1,39 @@
+{
+  "name": "one-more",
+  "version": "0.1.0",
+  "description": "One theme family with light and dark UI and syntax variants",
+  "keywords": [
+    "light",
+    "dark",
+    "adaptive",
+    "ui",
+    "syntax"
+  ],
+  "repository": "https://github.com/asiloisad/pulsar-one-more",
+  "license": "MIT",
+  "engines": {
+    "atom": ">=1.100.0"
+  },
+  "themes": [
+    {
+      "name": "more-light-ui",
+      "theme": "ui",
+      "stylesheetsPath": "styles/light-ui"
+    },
+    {
+      "name": "more-dark-ui",
+      "theme": "ui",
+      "stylesheetsPath": "styles/dark-ui"
+    },
+    {
+      "name": "more-light-syntax",
+      "theme": "syntax",
+      "stylesheetsPath": "styles/light-syntax"
+    },
+    {
+      "name": "more-dark-syntax",
+      "theme": "syntax",
+      "stylesheetsPath": "styles/dark-syntax"
+    }
+  ]
+}
