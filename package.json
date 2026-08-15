@@ -9,7 +9,7 @@
     "ui",
     "syntax"
   ],
-  "repository": "https://github.com/asiloisad/pulsar-one-more",
+  "repository": "https://github.com/asiloisad-pulsar/one-more",
   "license": "MIT",
   "engines": {
     "atom": ">=1.100.0"
