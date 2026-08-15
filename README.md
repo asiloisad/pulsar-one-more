@@ -17,7 +17,7 @@ contain the variable wrappers that let Pulsar and community packages resolve
 
 ## Installation
 
-To install `one-more` run command `ppm install asiloisad/pulsar-one-more` to install a package directly from the GitHub repository.
+To install `one-more` run command `ppm install asiloisad-pulsar/one-more` to install a package directly from the GitHub repository.
 
 ## Variants
 
