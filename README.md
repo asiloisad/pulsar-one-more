@@ -2,6 +2,9 @@
 
 One theme family with light and dark UI and syntax variants.
 
+> [!NOTE]
+> This package is in maintenance mode. In [Lumine](https://github.com/lumine-code/lumine), [one-theme](https://github.com/lumine-code/one-theme#theme-pack) is an example of a package with multiple theme variants. See the [theme development guide](https://github.com/lumine-code/lumine/blob/master/docs/developing-a-theme.md).
+
 > This package requires Pulsar support for packages that register multiple selectable themes from one package. It is currently intended for testing and showcasing that Pulsar pull request, not as a regular theme package for stock Pulsar builds.
 
 This package exposes four selectable Pulsar themes:
